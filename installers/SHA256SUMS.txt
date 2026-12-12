@@ -1,0 +1,2 @@
+929e367255a7e61d8e7feed6b9c93b65daa7bb9ca375fd75931be6f3f93989ba  SecondScreen-1.4.0-Windows-x64-Setup.exe
+59107b82c309ef3aca59ca309a10792f807c6a81922448a416200b59ef0e2860  SecondScreen-1.4.0-iPad-unsigned.ipa

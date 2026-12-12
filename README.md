@@ -4,13 +4,13 @@ Use your iPad as an extended Windows display over a USB data cable. Second Scree
 
 ## Download
 
-Get both files from the [Second Screen 1.4 release](https://github.com/johanneswindisch67/2nd-screen-release-build/releases/tag/v1.4.0).
+Download the files below from the [installers folder](installers/). The same packages are available from the [Second Screen 1.4 release](https://github.com/johanneswindisch67/2nd-screen-release-build/releases/tag/v1.4.0).
 
 | File | Use |
 | --- | --- |
-| `SecondScreen-1.4.0-Windows-x64-Setup.exe` | Installs the Windows app and adds Desktop and Start menu shortcuts. |
-| `SecondScreen-1.4.0-iPad-unsigned.ipa` | Install from Windows with Sideloadly and your Apple Account. |
-| `SHA256SUMS.txt` | Contains the SHA-256 checksums of both downloads. |
+| [`SecondScreen-1.4.0-Windows-x64-Setup.exe`](installers/SecondScreen-1.4.0-Windows-x64-Setup.exe) | Installs the Windows app and adds Desktop and Start menu shortcuts. |
+| [`SecondScreen-1.4.0-iPad-unsigned.ipa`](installers/SecondScreen-1.4.0-iPad-unsigned.ipa) | Install from Windows with Sideloadly and your Apple Account. |
+| [`SHA256SUMS.txt`](installers/SHA256SUMS.txt) | Contains the SHA-256 checksums of both downloads. |
 
 Use an x64 Windows 11 PC, an iPad running iPadOS 16 or later, and a USB cable that carries data. Installing the virtual display driver requires Windows administrator access. The Windows installer is unsigned, and the iPad app is packaged for you to sign locally.
 
