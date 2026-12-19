@@ -1,41 +1,39 @@
-# Second Screen 1.4
+# Second Screen 1.5
 
 Use your iPad as an extended Windows display over a USB data cable. Second Screen supports rotation, touch, Apple Pencil, and optional sharing of the iPad’s camera, microphone, and speakers.
 
 ## Download
 
-Download the files below from the [installers folder](installers/). The same packages are available from the [Second Screen 1.4 release](https://github.com/johanneswindisch67/2nd-screen-release-build/releases/tag/v1.4.0).
+Download Second Screen 1.5 from the [installers folder](installers/).
 
 | File | Use |
 | --- | --- |
-| [`SecondScreen-1.4.0-Windows-x64-Setup.exe`](installers/SecondScreen-1.4.0-Windows-x64-Setup.exe) | Installs the Windows app and adds Desktop and Start menu shortcuts. |
-| [`SecondScreen-1.4.0-iPad-unsigned.ipa`](installers/SecondScreen-1.4.0-iPad-unsigned.ipa) | Install from Windows with Sideloadly and your Apple Account. |
-| [`SHA256SUMS.txt`](installers/SHA256SUMS.txt) | Contains the SHA-256 checksums of both downloads. |
+| [`SecondScreen-1.5.0-Windows-x64-Setup.exe`](installers/SecondScreen-1.5.0-Windows-x64-Setup.exe) | Installs the Windows app, the signed virtual display driver, and the Desktop and Start menu shortcuts. |
+| [`SecondScreen-1.5.0-iPad-unsigned.ipa`](installers/SecondScreen-1.5.0-iPad-unsigned.ipa) | Sign and install the app with your Apple Account or your existing iPad development setup. |
+| [`SHA256SUMS.txt`](installers/SHA256SUMS.txt) | Lists the SHA-256 checksums for the packages in this folder. |
 
 Use an x64 Windows 11 PC, an iPad running iPadOS 16 or later, and a USB cable that carries data. Installing the virtual display driver requires Windows administrator access. The Windows installer is unsigned, and the iPad app is packaged for you to sign locally.
 
 ## 1. Set up Windows
 
-1. Install the desktop iTunes and iCloud versions linked on the [Sideloadly website](https://sideloadly.io/). Desktop iTunes provides the Apple Mobile Device Service that Second Screen uses for USB. Connect and unlock your iPad. If asked, select **Trust** on the iPad and enter its passcode.
-2. Open Virtual Driver Control. On the dashboard under **Display driver lifecycle**, select **Download & install** and approve the Windows prompt. After the signed **Virtual Display Driver** is online, set the virtual display count to **one** and dedicate that display to Second Screen. Leave a physical monitor selected as your Windows main display. [Virtual Display Driver setup](https://github.com/VirtualDrivers/Virtual-Display-Driver#quick-start)
-3. Optional for a 4:3 iPad. In Virtual Driver Control, add **1920 × 1440 at 60 Hz** to the virtual display’s resolutions and mark it preferred. Apply the driver settings. After connecting, check the selected resolution in **Settings → System → Display**. Second Screen uses the iPad’s orientation to rotate the virtual display. [Virtual Driver Control](https://github.com/VirtualDrivers/Virtual-Driver-Control)
-4. Run `SecondScreen-1.4.0-Windows-x64-Setup.exe`. To upgrade, close the running Second Screen app before launching Setup. Open **Second Screen** from the desktop shortcut, then select **Check setup** to verify Windows sees the iPad and the virtual display driver.
+1. Install **Apple Devices** from the Microsoft Store. Connect and unlock your iPad, accept **Trust** if prompted, and check that it appears in Apple Devices. Second Screen uses the USB component supplied by Apple Devices. [Apple Devices for Windows](https://apps.microsoft.com/detail/9NP83LWLPZ9K)
+2. Close Second Screen if it is running. If you have version 1.4 or earlier, uninstall the old Windows copy first to clear its per-user shortcuts. Run `SecondScreen-1.5.0-Windows-x64-Setup.exe` and approve the Windows administrator prompt. Setup stages the signed display driver, installs its on-demand helper, and adds **Second Screen** to the desktop and Start menu. [Bundled display driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3)
+3. Keep your physical monitor set as the main display. Open **Second Screen** from the shortcut and select **Check setup** to verify the USB connection and display installation.
 
 ## 2. Install on the iPad
 
-1. Install and open [Sideloadly](https://sideloadly.io/) on the Windows PC.
-2. Keep the iPad connected by USB and unlocked. Select it in Sideloadly, load `SecondScreen-1.4.0-iPad-unsigned.ipa`, enter your Apple Account, and click **Start**. Complete any sign-in prompts in Sideloadly. Reuse the same Apple Account when updating an existing installation.
-3. If prompted, turn on **Settings → Privacy & Security → Developer Mode** on the iPad. Let the iPad restart and confirm **Turn On** after it restarts. [Apple Developer Mode instructions](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device)
-4. If the iPad reports **Untrusted Developer**, open **Settings → General → VPN & Device Management** and trust the developer profile associated with the Apple Account you used. Open **Second Screen** from the iPad Home Screen. [Sideloadly troubleshooting](https://sideloadly.io/faq)
+1. Keep the iPad connected by USB and unlocked. Open `SecondScreen-1.5.0-iPad-unsigned.ipa` in your IPA signing tool, select your iPad, and sign and install the app with your Apple Account. Reuse the same account and bundle identifier when updating your installation.
+2. On Windows, iLoader imports IPA files and documents Apple Devices as a USB option. If you already use Sideloadly, follow its own Windows prerequisites, then select your iPad, load the IPA, and click **Start**. [iLoader](https://github.com/nab138/iloader#how-to-use) · [Apple Devices option](https://docs.sidestore.io/docs/installation/prerequisites) · [Sideloadly](https://sideloadly.io/)
+3. If prompted, turn on **Settings → Privacy & Security → Developer Mode** on the iPad. After it restarts, confirm **Turn On**. If the iPad reports **Untrusted Developer**, open **Settings → General → VPN & Device Management** and trust the developer profile associated with your Apple Account. [Apple Developer Mode instructions](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device) · [Developer trust help](https://sideloadly.io/faq)
 
-With a free Apple Account, the signature lasts seven days. Use Sideloadly to re-sign or refresh the app. [Sideloadly signing FAQ](https://sideloadly.io/faq)
+The iPad 1.4 app also works with Windows 1.5. With a free Apple Account, refresh the app when its seven-day signature expires. [Signing duration](https://sideloadly.io/faq)
 
 ## 3. Use your iPad as a second display
 
-1. Keep the USB data cable connected and open **Second Screen** on both devices. If the Windows app is stopped, select **Start sharing**. Windows activates the virtual monitor when it connects to the iPad app.
-2. Open **Settings → System → Display** on Windows. Set the virtual display to **Extend desktop to this display**, then drag its tile to match the iPad’s position beside your main monitor. Move a window over by dragging it or pressing **Win + Shift + Left Arrow** or **Win + Shift + Right Arrow**. [Microsoft multiple-monitor setup](https://support.microsoft.com/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a)
+1. Keep the USB data cable connected and open **Second Screen** on both devices. If the Windows app is stopped, select **Start sharing**. Windows creates the dedicated virtual monitor when it connects to the iPad app.
+2. Open **Settings → System → Display** on Windows. Drag the iPad display tile to match the iPad’s position beside your main monitor. Move a window over by dragging it or pressing **Win + Shift + Left Arrow** or **Win + Shift + Right Arrow**. [Microsoft multiple-monitor setup](https://support.microsoft.com/windows/how-to-use-multiple-monitors-in-windows-329c6962-5a4d-b481-7baa-bec9671f728a)
 3. Turn off iPad Rotation Lock for automatic portrait and landscape switching. Tap **⋯** in the bottom-left corner of the iPad app to open settings. Touch and Apple Pencil input are on by default. Windows apps with pen support can use Pencil pressure and tilt.
-4. To disconnect, select **Stop sharing** on Windows, close the iPad app, or unplug the cable.
+4. To disconnect, select **Stop sharing**, close either app, or unplug the cable. Windows removes the virtual adapter when sharing ends.
 
 ## Optional iPad audio and camera
 
@@ -51,14 +49,15 @@ Choose the front or rear camera on the iPad. Second Screen feeds the virtual cam
 
 ## Troubleshooting
 
-- **Windows is waiting for the iPad.** Unlock the iPad, accept the Trust prompt, open the iPad app, and run **Check setup** on Windows. If it reports zero USB devices, try a different data cable or USB port and check that desktop iTunes sees the iPad.
-- **Windows cannot activate the virtual display.** Open Virtual Driver Control and verify that the Virtual Display Driver is installed and configured with one virtual display. Keep your physical monitor as the main display.
+- **Windows is waiting for the iPad.** Unlock the iPad, accept the Trust prompt, open the iPad app, and run **Check setup** on Windows. If it reports zero USB devices, try a different data cable or USB port and check that Apple Devices sees the iPad.
+- **Windows cannot activate the virtual display.** Check that your physical monitor is the main display. If **Check setup** reports that the display component is missing, rerun Second Screen Setup and approve the administrator prompt.
 - **The iPad app no longer opens.** If the signature expired, use Sideloadly to sign the same IPA again with the same Apple Account.
 - **An audio or camera device is missing.** Run **Check setup** in the Windows app and confirm that the relevant optional component is installed. Restart the Windows app you plan to use so it refreshes its device list.
 
 To check a downloaded file, run this in PowerShell from the download folder and compare the result with `SHA256SUMS.txt`.
 
 ```powershell
-Get-FileHash .\SecondScreen-1.4.0-Windows-x64-Setup.exe -Algorithm SHA256
-Get-FileHash .\SecondScreen-1.4.0-iPad-unsigned.ipa -Algorithm SHA256
+Get-FileHash .\SecondScreen-1.5.0-Windows-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\SecondScreen-1.5.0-iPad-unsigned.ipa -Algorithm SHA256
 ```
+
