@@ -2,3 +2,5 @@
 59107b82c309ef3aca59ca309a10792f807c6a81922448a416200b59ef0e2860  SecondScreen-1.4.0-iPad-unsigned.ipa
 134d0d439aa0e70a0cc990ac0f4a90587137d9cae2966ce7d4bf4beb0f4e498a  SecondScreen-1.5.0-Windows-x64-Setup.exe
 59f7eb3f9dbdc1916734cb636f4ad246384b3d6a0a0ba4eaa35b7d9b7af53c78  SecondScreen-1.5.0-iPad-unsigned.ipa
+94dbd918dd72bae0044a091e9cef426cefa4ac2b450a77b4cef90b482feb7e27  SecondScreen-1.6.0-iPad-unsigned.ipa
+cb5418d6497618515feead5f433f0c1c6692e455d9bb74015576fe12d66cfdd2  SecondScreen-1.6.0-Windows-x64-Setup.exe
